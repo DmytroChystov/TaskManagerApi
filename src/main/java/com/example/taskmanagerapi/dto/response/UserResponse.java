@@ -1,4 +1,4 @@
-package com.example.taskmanagerapi.dto;
+package com.example.taskmanagerapi.dto.response;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
